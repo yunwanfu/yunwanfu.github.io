@@ -1,4 +1,9 @@
 User-agent: *
 Allow: /
 
+# Keep the WeChat QR code out of image search and page thumbnails.
+User-agent: Googlebot-Image
+Disallow: /wechat-qr.png
+Allow: /
+
 Sitemap: https://yunwanfu.github.io/sitemap.xml

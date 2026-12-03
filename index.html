@@ -16,11 +16,16 @@
   <meta property="og:title" content="Yunwan Fu (付芸菀)" />
   <meta property="og:description" content="Undergraduate at Shanghai Jiao Tong University working on embodied AI and Vision-Language-Action (VLA) models." />
   <meta property="og:url" content="https://yunwanfu.github.io/" />
-  <meta property="og:image" content="https://yunwanfu.github.io/photo.jpg" />
+  <meta property="og:image" content="https://yunwanfu.github.io/photo-square.jpg" />
+  <meta property="og:image:width" content="1000" />
+  <meta property="og:image:height" content="1000" />
+  <meta property="og:image:alt" content="Photo of Yunwan Fu (付芸菀)" />
+  <meta name="thumbnail" content="https://yunwanfu.github.io/photo-square.jpg" />
   <meta property="profile:first_name" content="Yunwan" />
   <meta property="profile:last_name" content="Fu" />
   <meta name="twitter:card" content="summary" />
   <meta name="twitter:site" content="@yunwan_fu" />
+  <meta name="twitter:image" content="https://yunwanfu.github.io/photo-square.jpg" />
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -28,7 +33,7 @@
     "name": "Yunwan Fu",
     "alternateName": ["付芸菀", "Fu Yunwan"],
     "url": "https://yunwanfu.github.io/",
-    "image": "https://yunwanfu.github.io/photo.jpg",
+    "image": ["https://yunwanfu.github.io/photo-square.jpg", "https://yunwanfu.github.io/photo.jpg"],
     "jobTitle": "Undergraduate Researcher",
     "affiliation": { "@type": "CollegeOrUniversity", "name": "Shanghai Jiao Tong University", "url": "https://www.sjtu.edu.cn/" },
     "knowsAbout": ["Embodied AI", "Vision-Language-Action models", "Agents", "Humanoid robots", "Vision-Language Models", "Robotics"],
@@ -404,7 +409,8 @@
   <h3 id="wechat-title">WeChat 微信联系须知</h3>
   <p lang="en">Please include your real name, institution, and purpose in the friend request.</p>
   <p lang="zh-CN">请在验证消息中注明真实姓名、所在机构和来意。</p>
-  <img src="wechat-qr.png" alt="WeChat QR code" width="220" height="220" />
+  <!-- QR is loaded only when the dialog opens, so search engines never pick it as the page thumbnail. -->
+  <img id="wechat-qr" data-src="wechat-qr.png" alt="WeChat QR code" width="220" height="220" />
   <button type="button" class="dlg-close">Close</button>
 </dialog>
 
@@ -455,6 +461,8 @@
     var dialog = document.getElementById('wechat-dialog');
     function closeDialog() { if (dialog.close) dialog.close(); else dialog.removeAttribute('open'); }
     wechat.addEventListener('click', function () {
+      var qr = document.getElementById('wechat-qr');
+      if (!qr.getAttribute('src')) qr.setAttribute('src', qr.getAttribute('data-src'));
       if (dialog.showModal) dialog.showModal(); else dialog.setAttribute('open', '');
     });
     dialog.querySelector('.dlg-close').addEventListener('click', closeDialog);
