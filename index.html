@@ -186,6 +186,7 @@
     .pub + .pub { margin-top: 28px; }
     .pub .thumb { display: block; }
     .pub .thumb img { display: block; width: 100%; height: auto; border-radius: 6px; box-shadow: 0 0 0 1px var(--rule); }
+    .pub.no-thumb { grid-template-columns: 1fr; }
     .pub .info { min-width: 0; }
     .pub h3 { margin: 0 0 4px; font-size: 1rem; font-weight: 600; line-height: 1.5; text-wrap: pretty; }
     .pub p { margin: 0; font-size: 0.95rem; line-height: 1.6; }
@@ -270,9 +271,9 @@
       <h1 data-l="zh">付芸菀<span class="alt">Yunwan Fu</span></h1>
       <h1 data-l="en">Yunwan Fu<span class="alt">付芸菀</span></h1>
 
-      <p data-l="zh">我现为上海交通大学三年级本科生。此外，我也正与南加州大学（USC）的 <a href="https://psi-lab.ai/" target="_blank" rel="noopener noreferrer">Physical Superintelligence (PSI) Lab</a> 合作，指导教师为<a href="https://yuewang.xyz/" target="_blank" rel="noopener noreferrer">王岳</a>教授。我的研究兴趣涵盖具身智能、视觉-语言-动作（VLA）模型、Agent、人形机器人（Humanoid）、视觉-语言模型（VLM）以及面向机器人的 Agent Harness。</p>
+      <p data-l="zh">我现为上海交通大学IEEE试点班自动化专业三年级本科生，目前正与斯坦福大学的 <a href="https://msl.stanford.edu/" target="_blank" rel="noopener noreferrer">Multi-robot Systems Lab (MSL)</a> 合作，指导教师为<a href="https://web.stanford.edu/~schwager" target="_blank" rel="noopener noreferrer">Mac Schwager</a>教授。此外，我也正与南加州大学（USC）的 <a href="https://psi-lab.ai/" target="_blank" rel="noopener noreferrer">Physical Superintelligence (PSI) Lab</a> 合作，指导教师为<a href="https://yuewang.xyz/" target="_blank" rel="noopener noreferrer">王岳</a>教授。我的研究兴趣涵盖具身智能、视觉-语言-动作（VLA）模型、Agent、人形机器人（Humanoid）、视觉-语言模型（VLM）以及面向机器人的 Agent Harness。</p>
       <p class="more" data-l="zh">同时，我也非常喜欢长跑和烘焙，欢迎来吃我烤的可爱兔子饼干:)</p>
-      <p data-l="en">I am currently a third-year undergraduate at Shanghai Jiao Tong University. I am also collaborating with the <a href="https://psi-lab.ai/" target="_blank" rel="noopener noreferrer">Physical Superintelligence (PSI) Lab</a> at the University of Southern California, under the guidance of Prof. <a href="https://yuewang.xyz/" target="_blank" rel="noopener noreferrer">Yue Wang</a>. My research interests span embodied intelligence, Vision-Language-Action (VLA) models, agents, humanoid robots, Vision-Language Models (VLMs), and agent harnesses for robotics.</p>
+      <p data-l="en">I am currently a third-year undergraduate in the Automation program of the IEEE Pilot Class at Shanghai Jiao Tong University, and I am working with the <a href="https://msl.stanford.edu/" target="_blank" rel="noopener noreferrer">Multi-robot Systems Lab (MSL)</a> at Stanford University, under the guidance of Prof. <a href="https://web.stanford.edu/~schwager" target="_blank" rel="noopener noreferrer">Mac Schwager</a>. I am also collaborating with the <a href="https://psi-lab.ai/" target="_blank" rel="noopener noreferrer">Physical Superintelligence (PSI) Lab</a> at the University of Southern California, under the guidance of Prof. <a href="https://yuewang.xyz/" target="_blank" rel="noopener noreferrer">Yue Wang</a>. My research interests span embodied intelligence, Vision-Language-Action (VLA) models, agents, humanoid robots, Vision-Language Models (VLMs), and agent harnesses for robotics.</p>
       <p class="more" data-l="en">I also love long-distance running and baking, and you are welcome to come try the cute bunny cookies I bake :)</p>
 
       <ul class="links">
@@ -315,10 +316,17 @@
   <section id="news" class="panel" role="tabpanel" aria-labelledby="tab-news">
     <ul class="entries">
       <li>
-        <div class="when"><span data-l="zh">2026.10</span><span data-l="en">2026.10</span></div>
+        <div class="when"><span data-l="zh">2026.12</span><span data-l="en">2026.12</span></div>
         <div class="what">
-          <span data-l="zh">加入萝博派对（RoboParty）实习，从事 Agent 研究</span>
-          <span data-l="en">Joined RoboParty as an intern, working on agent research</span>
+          <span data-l="zh">论文 <a href="https://openreview.net/group?id=ICLR.cc/2027/Conference" target="_blank" rel="noopener noreferrer">Ψ0.1</a> 被 ICLR 2027 录用</span>
+          <span data-l="en">Paper <a href="https://openreview.net/group?id=ICLR.cc/2027/Conference" target="_blank" rel="noopener noreferrer">Ψ0.1</a> accepted to ICLR 2027</span>
+        </div>
+      </li>
+      <li>
+        <div class="when"><span data-l="zh">2026.11</span><span data-l="en">2026.11</span></div>
+        <div class="what">
+          <span data-l="zh">加入斯坦福大学 <a href="https://msl.stanford.edu/" target="_blank" rel="noopener noreferrer">Multi-robot Systems Lab (MSL)</a></span>
+          <span data-l="en">Joined the <a href="https://msl.stanford.edu/" target="_blank" rel="noopener noreferrer">Multi-robot Systems Lab (MSL)</a> at Stanford University</span>
         </div>
       </li>
       <li>
@@ -326,6 +334,13 @@
         <div class="what">
           <span data-l="zh">论文 <a href="https://arxiv.org/abs/2611.07679" target="_blank" rel="noopener noreferrer">PhySA</a> 被 R2RL @ CoRL 2026 录用</span>
           <span data-l="en">Paper <a href="https://arxiv.org/abs/2611.07679" target="_blank" rel="noopener noreferrer">PhySA</a> accepted to R2RL @ CoRL 2026</span>
+        </div>
+      </li>
+      <li>
+        <div class="when"><span data-l="zh">2026.10</span><span data-l="en">2026.10</span></div>
+        <div class="what">
+          <span data-l="zh">加入萝博派对（RoboParty）实习，从事 Agent 研究</span>
+          <span data-l="en">Joined RoboParty as an intern, working on agent research</span>
         </div>
       </li>
       <li>
@@ -375,6 +390,12 @@
 
   <section id="publications" class="panel" role="tabpanel" aria-labelledby="tab-publications">
     <ul class="pubs">
+      <li class="pub no-thumb">
+        <div class="info">
+          <h3>Ψ0.1: A Steerable Humanoid VLA Model for Long-Horizon Loco-Manipulation</h3>
+          <p class="venue"><i>ICLR 2027 (accepted).</i></p>
+        </div>
+      </li>
       <li class="pub">
         <a class="thumb" href="https://arxiv.org/abs/2611.07679" target="_blank" rel="noopener noreferrer">
           <img src="physa-thumb.jpg" alt="Humanoid poses from a vanilla PPO rollout and a PhySA rollout" width="743" height="751" />
@@ -391,8 +412,8 @@
 
 
   <footer>
-    <span data-l="zh">© 2026 付芸菀 · 最后更新：2026 年 11 月</span>
-    <span data-l="en">© 2026 Yunwan Fu · Last updated: November 2026</span>
+    <span data-l="zh">© 2026 付芸菀 · 最后更新：2026 年 12 月</span>
+    <span data-l="en">© 2026 Yunwan Fu · Last updated: December 2026</span>
   </footer>
 </main>
 
