@@ -186,7 +186,6 @@
     .pub + .pub { margin-top: 28px; }
     .pub .thumb { display: block; }
     .pub .thumb img { display: block; width: 100%; height: auto; border-radius: 6px; box-shadow: 0 0 0 1px var(--rule); }
-    .pub.no-thumb { grid-template-columns: 1fr; }
     .pub .info { min-width: 0; }
     .pub h3 { margin: 0 0 4px; font-size: 1rem; font-weight: 600; line-height: 1.5; text-wrap: pretty; }
     .pub p { margin: 0; font-size: 0.95rem; line-height: 1.6; }
@@ -390,7 +389,10 @@
 
   <section id="publications" class="panel" role="tabpanel" aria-labelledby="tab-publications">
     <ul class="pubs">
-      <li class="pub no-thumb">
+      <li class="pub">
+        <a class="thumb" href="https://openreview.net/forum?id=0KUMeXzFw4" target="_blank" rel="noopener noreferrer">
+          <img src="psi-thumb.jpg" alt="Ψ0.1 long-horizon loco-manipulation: a humanoid collects fruit and drinks, pushes a cart, cleans a table, serves food and collects clothes" width="800" height="451" />
+        </a>
         <div class="info">
           <h3><a href="https://openreview.net/forum?id=0KUMeXzFw4" target="_blank" rel="noopener noreferrer">Ψ0.1: A Steerable Humanoid VLA Model for Long-Horizon Loco-Manipulation</a></h3>
           <p>Hongyi Jing, Jionghao Wang, Songlin Wei, Weiduo Yuan, Liang Heng, Haoyi Lin, <b>Yunwan Fu</b>, Junsoo Kim, Andrew Park, Xiawei Liu, Muchen Xu, Xin Li, Wenping Wang, Di Huang, Yue Wang.</p>
